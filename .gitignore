@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+/dis
+/go
+/human
+/trace
