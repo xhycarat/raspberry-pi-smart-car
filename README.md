@@ -18,3 +18,7 @@
     done
 
 运行摄像头脚本需要 Python 3、OpenCV 和 NumPy。灯带脚本需要 rpi_ws281x。GPIO 编号和设备索引以源码为准。
+
+## 项目文档
+
+[硬件接线与操作说明](docs/hardware-and-controls.md)
